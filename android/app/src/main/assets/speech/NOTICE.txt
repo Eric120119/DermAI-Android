@@ -1,0 +1,14 @@
+DermAI Android speech assets
+
+Zipformer CTC small zh INT8, 2025-07-16, model author k2-fsa
+https://huggingface.co/csukuangfj/sherpa-onnx-zipformer-ctc-small-zh-int8-2025-07-16
+Apache License 2.0 (ASR-LICENSE.txt). The model is unchanged. DermAI converted
+the original tokens.txt to the packed byte vocabulary tokens.bin, removing the
+word delimiter for Mandarin output. Byte mapping follows sherpa-onnx BBPE.
+
+MeloTTS Chinese, Copyright (c) 2024 MyShell.ai
+https://huggingface.co/myshell-ai/MeloTTS-Chinese
+https://huggingface.co/csukuangfj/vits-melo-tts-zh_en
+MIT license (TTS-LICENSE.txt). The INT8 ONNX weights are unchanged.
+DermAI selected and packed Han entries from lexicon.txt and mapped each
+phoneme to its numeric token from tokens.txt, producing zh.bin.
