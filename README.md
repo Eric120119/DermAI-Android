@@ -9,7 +9,8 @@
 <p align="center">
   <a href="https://github.com/Eric120119/DermAI-Android/releases/download/v2.0.1/DermAI-2.0.1-Standalone.apk"><strong>下载安卓版 v2.0.1（964 MB）</strong></a>　·　
   <a href="https://github.com/Eric120119/DermAI-Android/releases/tag/v2.0.1">发布说明</a>　·　
-  <a href="android/TOOLS.md">开发者指南</a>
+  <a href="android/TOOLS.md">开发者指南</a>　·　
+  <a href="LICENSE">Apache-2.0 许可证</a>
 </p>
 
 知爪是一款原生 Android 应用。狗狗反复抓耳、猫咪突然掉毛时，可以直接描述症状，或拍一张患处照片。应用会提示值得核对的外观，追问病程和精神食欲，并整理下一步建议。模型随 APK 安装，核心功能无需电脑、账号、API 密钥或网络。
@@ -107,8 +108,18 @@ $sdk = 'D:\tools\android-sdk'
 
 以上为工程测试，未验证临床准确率。ARM64 已编译打包，尚未完成实体手机兼容性、真实收音与回声、持续发热耗电测试。模拟器用时不能预测手机性能。
 
-## 反馈与授权
+## 问题反馈
 
 遇到问题可在 [Issues](https://github.com/Eric120119/DermAI-Android/issues) 提供应用版本、设备型号、Android 版本、复现步骤和期望结果。请隐去姓名、定位、照片元数据、真实病历、密钥与其他私人信息。
 
-项目源码公开供查阅。原创代码暂未附加单独的开源许可证。依赖、模型和测试图片各自遵循其原许可，详见[第三方来源与说明](THIRD_PARTY.md)。截图中的犬皮肤样图来自 Kalumet 的 [Allergische Dermatitis Hund](https://commons.wikimedia.org/wiki/File:Allergische_Dermatitis_Hund.jpg)，经缩放、裁切，按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 提供。
+## 开源许可证
+
+Copyright 2026 DermAI-Android contributors
+
+知爪 DermAI 的原创代码采用 [Apache License 2.0](LICENSE)（`Apache-2.0`）。你可以使用、修改和再分发代码，也可以用于商业项目。许可证第 3 条明确了贡献者授予的专利许可范围。
+
+再分发时，请随附许可证副本，在修改过的文件中显著标明变更，并按第 4 条保留适用的版权、署名和其他声明。具体条款以[许可证全文](LICENSE)为准。
+
+第三方模型权重、词表、词典、依赖库、图标和外部数据各自遵循原许可，详见[第三方来源与说明](THIRD_PARTY.md)及[模型清单](android/MODELS.md)。
+
+[竖屏照片截图](android/verified/phone-photo.png)和[横屏照片截图](android/verified/ld-photo.png)使用了 Kalumet 拍摄的 [Allergische Dermatitis Hund](https://commons.wikimedia.org/wiki/File:Allergische_Dermatitis_Hund.jpg)。照片经缩放和裁切，这两张截图按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 提供。
