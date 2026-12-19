@@ -1,0 +1,14 @@
+
+[VoiceProbe] camera
+
+[VoiceProbe] preview frames=7 checked=1 | synthetic TTS and ASR
+
+[VoiceProbe] transcript=我的小狗皮肤发红一直在抓 | deliver to Talk.result
+
+[VoiceProbe] UI assertion passed | waiting for MediaPlayer completion
+
+[VoiceProbe] draft and photo preserved with 800 characters plus speech, no automatic submission
+
+PASS VoiceProbe synthetic input only; MediaPlayer completed; frames=7->61->109; checked=3
+你说 · 我的小狗皮肤发红一直在抓
+它的精神和食欲都和平时一样吗？

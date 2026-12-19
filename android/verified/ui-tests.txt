@@ -1,0 +1,51 @@
+PASS 档案
+PASS 今天，毛孩子怎么了？
+PASS 相册选图
+PASS 拍照
+PASS 发送
+PASS 语音输入
+PASS 视频问诊
+PASS 急症自查
+PASS 问诊
+PASS 0 次
+PASS 频繁抓挠
+PASS 局部掉毛
+PASS 皮肤发红
+PASS 皮屑结痂
+PASS 狗狗
+PASS 还需补充信息
+PASS 猫咪
+PASS 食欲下降
+PASS 精神食欲正常
+PASS 问诊小结
+PASS 建议今天就诊
+PASS 查找附近宠物医院
+PASS 关闭
+PASS 主人描述
+PASS 初筛建议
+PASS 急症自查
+PASS 突然虚脱
+PASS 呼吸困难
+PASS 出血不止
+PASS 查找附近宠物医院
+PASS 立即急诊
+PASS 档案
+PASS 建议立即前往宠物急诊
+PASS 用地图找 24 小时急诊
+PASS 手动选择地点
+PASS 1 次
+PASS 立即急诊  ·  4 轮
+PASS 档案
+PASS 频繁抓挠
+PASS 立即急诊  ·  4 轮
+PASS 新建问诊
+PASS 立即急诊
+PASS 设置
+PASS 今天，毛孩子怎么了？
+PASS 本机 AI 引擎
+PASS 支持离线
+PASS 运行离线自检
+PASS Qwen3.5 · 0.8B
+PASS CLIP · ViT-B/32
+PASS Zipformer + MeloTTS
+PASS 50 UI checks
